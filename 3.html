@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form Validation</title>
+    </head>
+    <body>
+        <h1>Form</h1>
+        <input type="text" id="name" placeholder="Enter name">
+        <button onclick="sayHello()">Submit</button>
+        <script>
+            function sayHello() {
+                var name = document.getElementById("name").value;
+                if (name === "") {
+                    alert("Enter name");
+                } else {
+                    alert("Hello " + name);
+                }
+            }
+            </script>
+    </body>
+</html>
